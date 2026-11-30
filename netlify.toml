@@ -1,0 +1,9 @@
+[build]
+  # The Streamlit app runs in the browser via stlite (see index.html),
+  # so the site is published as static files from the repo root.
+  publish = "."
+
+[build.environment]
+  # Pin Python to a version with prebuilt wheels for pandas/numpy/scipy.
+  # Python 3.14 (the build image default) forces these to compile from source, which fails.
+  PYTHON_VERSION = "3.11"
