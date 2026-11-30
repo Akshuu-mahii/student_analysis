@@ -1,4 +1,4 @@
-﻿"""
+"""
 Student Performance Analytics & Academic Intelligence Platform
 AI-Powered · v4.0 · Full-Stack Upgrade
 """
